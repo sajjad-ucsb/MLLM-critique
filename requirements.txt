@@ -1,0 +1,35 @@
+# Tested with Python 3.10; versions are the ones used for the paper.
+
+# Models / generation
+torch==2.3.1
+torchvision==0.18.1
+transformers==4.57.6
+accelerate==1.13.0
+qwen-vl-utils==0.0.14
+einops==0.8.2
+timm==1.0.27
+Pillow>=10.0
+
+# API-served models and LLM judges
+openai==2.38.0
+anthropic==0.121.0
+
+# Data
+pandas==2.3.3
+pyarrow==24.0.0
+numpy==1.26.4
+requests>=2.31
+openpyxl==3.1.5
+
+# Metrics
+rouge-score==0.1.2
+bert-score==0.3.13
+sentence-transformers==5.5.1
+evaluate==0.4.6
+tensorflow==2.15.1
+bleurt @ git+https://github.com/google-research/bleurt.git
+
+# Analysis / plots
+scipy==1.15.3
+matplotlib==3.10.9
+tqdm>=4.66

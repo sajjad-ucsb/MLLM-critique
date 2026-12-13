@@ -1,0 +1,22 @@
+# Data rebuilt locally (Reddit text and images are not redistributed)
+data/raw/
+data/processed/
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.key
+.rpcd_keys
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
